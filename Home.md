@@ -13,3 +13,9 @@ See the [Release page](https://github.com/rvandoosselaer/JmeModelEditor/releases
 Some models don't store the textures inside the file (packed) but point to a location on the file system. In this case, you should add the relative root folder to the asset root paths. You can edit the asset root paths, by clicking on the `Open settings` icon in the toolbar.
 
 eg. When the model `/Users/rvandoosselaer/assets/Models/Jaime/Jaime.j3o` uses `Models/Jaime/diffuseMap.jpg` as texture, you should add the folder `/Users/rvandoosselaer/assets` as an asset root path.
+
+> 💡 In cases where a texture could not be resolved, the log will give you additional information in locating the textures:
+> ```
+> [jME3 Main] ERROR com.jme3.texture.Texture - Cannot locate texture Models/Jaime/diffuseMap.jpg (Mipmapped)
+> [jME3 Main] ERROR com.jme3.texture.Texture - Cannot locate texture Models/Jaime/NormalMap.jpg (Mipmapped)
+> ```
