@@ -21,3 +21,9 @@ eg. When the model `/Users/rvandoosselaer/assets/Models/Jaime/Jaime.j3o` uses `M
 > [jME3 Main] ERROR com.jme3.texture.Texture - Cannot locate texture Models/Jaime/diffuseMap.jpg (Mipmapped)
 > [jME3 Main] ERROR com.jme3.texture.Texture - Cannot locate texture Models/Jaime/NormalMap.jpg (Mipmapped)
 > ```
+
+### My model is black
+
+Depending on the material of your model, it will require lights to be shown. You can enable different lights (Ambient, Directional, Light probes) in the Scene tab in the panel on the right.
+
+![](https://i.imgur.com/ivQp40P.png)
