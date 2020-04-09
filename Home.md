@@ -1,0 +1,15 @@
+![](https://i.imgur.com/flNITgC.png) Welcome to the JmeModelEditor wiki!
+
+JmeModelEditor is a utility to quickly load and view jMonkeyEngine compatible models. Easily validate your models and scenes before implementing them in your application.
+
+Although JmeModelEditor is able to load a variety of formats (.blend, .obj, .gltf, ...) it is recommended to (only) use the jMonkeyEngine binary .j3o format. The JmeModelEditor is developed with the idea of being the last step in the asset pipeline. To validate the conversion process and try out some minor adjustments to the look and feel of the model.
+
+See the [Release page](https://github.com/rvandoosselaer/JmeModelEditor/releases) for the release notes and the latest stable release.
+
+## Common issues
+
+## When I load a model the textures are not resolved.
+
+Some models don't store the textures inside the file (packed) but point to a location on the file system. In this case, you should add the relative root folder to the asset root paths. You can edit the asset root paths, by clicking on the `Open settings` icon in the toolbar.
+
+eg. When the model `/Users/rvandoosselaer/assets/Models/Jaime/Jaime.j3o` uses `Models/Jaime/diffuseMap.jpg` as texture, you should add the folder `/Users/rvandoosselaer/assets` as an asset root path.
