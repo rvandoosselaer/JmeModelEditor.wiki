@@ -8,7 +8,7 @@ See the [Release page](https://github.com/rvandoosselaer/JmeModelEditor/releases
 
 ## Common issues
 
-## When I load a model the textures are not resolved.
+### When I load a model the textures are not displayed.
 
 Some models don't store the textures inside the file (packed) but point to a location on the file system. In this case, you should add the relative root folder to the asset root paths. You can edit the asset root paths, by clicking on the `Open settings` icon in the toolbar.
 
