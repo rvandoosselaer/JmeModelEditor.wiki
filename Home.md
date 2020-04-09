@@ -24,6 +24,6 @@ eg. When the model `/Users/rvandoosselaer/assets/Models/Jaime/Jaime.j3o` uses `M
 
 ### My model is black
 
-Depending on the material of your model, it will require lights to be shown. You can enable different lights (Ambient, Directional, Light probes) in the Scene tab in the panel on the right.
+Depending on the material of your model, it will require lights to be displayed. You can enable different lights (Ambient, Directional, Light probes) and their settings in the Scene tab in the panel on the right.
 
 ![](https://i.imgur.com/ivQp40P.png)
