@@ -2,7 +2,7 @@
 
 JmeModelEditor is a utility to quickly load and view jMonkeyEngine compatible models. Easily validate your models and scenes before implementing them in your application.
 
-Although JmeModelEditor is able to load a variety of formats (.blend, .obj, .gltf, ...) it is recommended to (only) use the jMonkeyEngine binary .j3o format. The JmeModelEditor is developed with the idea of being the last step in the asset pipeline. To validate the conversion process and try out some minor adjustments to the look and feel of the model.
+Although JmeModelEditor is able to load a variety of formats (.blend, .obj, .gltf, ...) it is recommended to (only) use the jMonkeyEngine binary .j3o format. The JmeModelEditor is developed with the idea of being the last step in the asset pipeline: to validate the conversion process and try out some minor adjustments to the look and feel of the model.
 
 See the [Release page](https://github.com/rvandoosselaer/JmeModelEditor/releases) for the release notes and the latest stable release.
 
