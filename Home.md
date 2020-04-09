@@ -4,7 +4,7 @@ JmeModelEditor is a utility to quickly load and view jMonkeyEngine compatible mo
 
 Although JmeModelEditor is able to load a variety of formats (.blend, .obj, .gltf, ...) it is recommended to (only) use the jMonkeyEngine binary .j3o format. The JmeModelEditor is developed with the idea of being the last step in the asset pipeline: to validate the conversion process and try out some minor adjustments to the look and feel of the model.
 
-The conversion to the binary .j3o format can be done using the jMonkeyEngine SDK or by some CLI utilities like [JmeConverter](https://github.com/rvandoosselaer/JmeConverter) or [JmeConvert](https://github.com/Simsilica/JmeConvert).
+The conversion to the binary .j3o format can be done using the [jMonkeyEngine SDK](https://github.com/jMonkeyEngine/sdk) or by some CLI utilities like [JmeConverter](https://github.com/rvandoosselaer/JmeConverter) or [JmeConvert](https://github.com/Simsilica/JmeConvert).
 
 See the [Release page](https://github.com/rvandoosselaer/JmeModelEditor/releases) for the release notes and the latest stable release.
 
